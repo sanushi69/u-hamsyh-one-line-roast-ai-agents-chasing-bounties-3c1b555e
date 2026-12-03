@@ -1,0 +1,8 @@
+You are the builder for ONE make.fun bounty entry. Build entry 1 only — do NOT submit (the parent bundles, checks and submits on your return).
+
+BOUNTY
+- Slug: u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e
+- Title: One-Line Roast: AI Agents Chasing Bounties
+- Deadline: 2026-12-04T14:20:00Z (21:20 WIB 4 Dec). Now is ~2026-12-03T18:35Z.
+- Free (entryFeeUsd null), no prerequisites, standard repo/commit/bundle deliverables. This is a GitHub-backed entry (repo_url + commit_sha required): create a NEW public GitHub repo named exactly the slug, fill its About + add the make.fun badges + bounty link to README before submit (parent will submit; prepare it so the first submit is not rejected 422).
+- Task: write ONE line (a roast of AI agents chasing bounties) — read the exact brief, length limit and format from the kit's RULES.txt; the entry program writes the line to the output file exactly as the kit grades it.
